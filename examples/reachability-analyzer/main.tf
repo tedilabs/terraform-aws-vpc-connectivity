@@ -95,7 +95,7 @@ data "aws_ami" "ubuntu" {
 
 module "security_group" {
   source  = "tedilabs/network/aws//modules/security-group"
-  version = "~> 1.2.0"
+  version = "~> 1.6.0"
 
   name = "reachability-analyzer-test"
 
@@ -125,7 +125,7 @@ module "security_group" {
 
 module "instance" {
   source  = "tedilabs/ec2/aws//modules/instance"
-  version = "~> 0.2.0"
+  version = "~> 0.6.0"
 
   name = "reachability-analyzer-test"
   type = "t2.micro"
